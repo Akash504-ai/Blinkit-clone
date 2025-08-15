@@ -31,12 +31,6 @@ git clone https://github.com/your-username/blinkit-clone.git
 
 Simply open index.html in your preferred web browser.
 
-📷 Screenshots
-<img width="1887" height="903" alt="image" src="https://github.com/user-attachments/assets/f624339f-ed6d-434c-a3ea-7e3e54d1d92b" />
-<img width="1626" height="889" alt="image" src="https://github.com/user-attachments/assets/13a828f6-c041-4da9-9003-e1132e24135a" />
-<img width="1863" height="741" alt="image" src="https://github.com/user-attachments/assets/983b4270-3ad7-4405-90bb-2c47a4b45e0e" />
-
-
 🛠️ Technologies Used
 
 HTML5 – Structure
